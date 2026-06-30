@@ -1,0 +1,78 @@
+.sidebar {
+  max-width: 260px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.sidebar-block {
+  background: white;
+  border-radius: 12px;
+  padding: 28px 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(68, 68, 68, 0.08);
+}
+
+.sidebar-title {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--black);
+}
+
+.season-sale {
+  margin-top: 12px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+
+  img {
+    width: 100%;
+    display: block;
+  }
+}
+
+.search {
+  position: relative;
+
+  .search-row {
+    padding-right: 35px;
+  }
+}
+
+.search-icon {
+  position: absolute;
+  right: 12px;
+  top: 8px;
+}
+
+.price-bar {
+  display: flex;
+  gap: 16px;
+
+  .input {
+    text-align: center;
+    padding: 12px 10px;
+  }
+}
+
+.colors {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.color {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.color-name {
+  font-size: 15.5px;
+  cursor: pointer;
+}

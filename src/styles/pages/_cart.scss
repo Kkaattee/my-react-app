@@ -1,0 +1,70 @@
+// src/styles/pages/_cart.scss
+
+.cart {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  margin-top: 80px;
+}
+
+.order-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.product-list {
+  max-width: 720px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  border-bottom: 2px solid var(--black);
+  padding-bottom: 10px;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 80px 20px;
+  font-size: 18px;
+  color: var(--text-gray);
+}
+
+// Order summary
+.order {
+  max-width: 360px;
+  width: 100%;
+  padding: 40px;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+}
+
+.order .title {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--border-light);
+  margin-bottom: 15px;
+
+  &:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+}
+
+.total {
+  font-weight: 600;
+  font-size: 18px;
+  border-top: 2px solid var(--black);
+  padding-top: 15px;
+  margin-top: 10px;
+}

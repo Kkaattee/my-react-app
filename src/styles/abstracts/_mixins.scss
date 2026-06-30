@@ -1,0 +1,14 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin button-hover {
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: #222;
+    transform: translateY(-2px);
+  }
+}

@@ -1,0 +1,29 @@
+@import "./styles/abstracts/variables";
+@import "./styles/abstracts/colors";
+@import "./styles/abstracts/mixins";
+
+@import "./styles/base/reset";
+
+@import "./styles/components/header";
+@import "./styles/components/sidebar";
+@import "./styles/components/product-card";
+@import "./styles/components/pagination";
+@import "./styles/components/sort";
+
+@import "./styles/pages/shop";
+@import "./styles/pages/cart";
+
+@import "./styles/components/footer";
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

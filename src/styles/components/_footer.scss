@@ -1,0 +1,81 @@
+.footer {
+  border-top: 20px solid #eee;
+  margin-top: 120px;
+  padding-top: 60px;
+}
+
+.footer-info {
+  display: flex;
+  gap: 60px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.column-1 {
+  max-width: 331px;
+}
+
+.footer .logo {
+  margin-bottom: 20px;
+}
+
+.about-brand {
+  margin-bottom: 30px;
+  color: var(--text-gray);
+  line-height: 1.7;
+}
+
+.find-us-text {
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.find-us-links {
+  display: flex;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.find-us-links a {
+  text-decoration: none;
+  color: var(--text-dark);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.custom-list {
+  list-style: none;
+}
+
+.custom-list .item {
+  margin-bottom: 12px;
+}
+
+.custom-list a {
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.copyright {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  color: var(--text-gray);
+}
+
+.payment-methods {
+  display: flex;
+  gap: 12px;
+}
